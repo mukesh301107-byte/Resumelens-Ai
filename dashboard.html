@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard - ResumeLens AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+<body data-page="dashboard">
+  <header id="nav"></header>
+  <main class="container">
+    <div class="page-title">
+      <h1 style="font-size:2rem" id="hello">Dashboard</h1>
+      <p>Upload a PDF resume, choose a role and get an explained match.</p>
+    </div>
+
+    <section class="stats" id="stats" style="margin:8px 0 26px"></section>
+
+    <section class="panel">
+      <h2>Analyse a resume</h2>
+      <div class="grid g2" style="align-items:start">
+        <div>
+          <label class="drop" id="drop" for="file">
+            <input type="file" id="file" accept="application/pdf,.pdf">
+            <span id="dropText"><b>Choose a PDF resume</b><br>or drag it here (max 10 MB)</span>
+          </label>
+          <div class="field" style="margin-top:14px">
+            <label for="pasteText">No PDF? Paste your resume text instead</label>
+            <textarea id="pasteText" placeholder="Paste resume text here"></textarea>
+          </div>
+        </div>
+        <div>
+          <div class="field"><label for="jobSel">Target role</label><select id="jobSel"></select></div>
+          <p class="muted" id="jobInfo" style="font-size:.9rem"></p>
+          <button class="btn primary" id="analyzeBtn" style="width:100%">Analyse resume</button>
+          <div class="progress" id="progress" hidden><span class="spinner"></span><span id="progressText"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="result" class="stack" style="margin-top:26px" hidden></section>
+
+    <section class="stack" style="margin-top:34px">
+      <h2>Analysis history</h2>
+      <div class="grid g2" style="align-items:start">
+        <div class="panel"><canvas id="histChart" height="170"></canvas><p class="muted center" id="histEmpty" hidden>Your score trend appears after your first analysis.</p></div>
+        <div class="panel table-wrap" id="histTable"></div>
+      </div>
+    </section>
+  </main>
+  <script src="js/app.js"></script>
+      <!-- Your login form and other HTML content -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

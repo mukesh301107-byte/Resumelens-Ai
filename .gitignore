@@ -1,0 +1,17 @@
+# Local secrets
+.env
+php/config.local.php
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Trained model artifacts (may be large / generated separately)
+models/*.pkl
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db

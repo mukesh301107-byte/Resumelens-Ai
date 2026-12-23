@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign up - ResumeLens AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="signup">
+  <header id="nav"></header>
+  <main class="container">
+    <section class="auth panel">
+      <h2>Create your account</h2>
+      <p class="muted">It takes a minute. Your resumes stay in your own account.</p>
+      <form id="signupForm" novalidate>
+        <div class="field"><label for="name">Full name</label><input id="name" autocomplete="name" required></div>
+        <div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="password">Password (6+ characters)</label><input id="password" type="password" autocomplete="new-password" required></div>
+        <div class="field"><label for="password2">Confirm password</label><input id="password2" type="password" autocomplete="new-password" required></div>
+        <button class="btn primary" style="width:100%" type="submit">Create account</button>
+      </form>
+      <p class="muted" style="margin:16px 0 0">Already registered? <a href="login.html">Log in</a></p>
+    </section>
+  </main>
+  <script src="js/app.js"></script>
+</body>
+</html>

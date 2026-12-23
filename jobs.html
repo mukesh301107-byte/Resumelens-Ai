@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jobs - ResumeLens AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="jobs">
+  <header id="nav"></header>
+  <main class="container">
+    <div class="page-title">
+      <h1 style="font-size:2rem">Job roles</h1>
+      <p>These are the roles your resume is compared against. Edit a role's required skills or add your own.</p>
+    </div>
+    <div class="row" style="margin:18px 0;align-items:center">
+      <input id="q" type="search" placeholder="Search roles or skills" aria-label="Search roles or skills">
+      <div style="flex:0 0 auto;min-width:0"><button class="btn primary" id="addJob">Add a job</button></div>
+    </div>
+    <div class="grid g3" id="jobGrid"></div>
+
+    <dialog id="jobDlg">
+      <form id="jobForm" novalidate>
+        <h2 id="dlgTitle">Add a job</h2>
+        <input type="hidden" id="jobId">
+        <div class="field"><label for="jTitle">Job title</label><input id="jTitle" maxlength="120" required></div>
+        <div class="field"><label for="jSkills">Required skills (comma separated)</label><textarea id="jSkills" required placeholder="react, typescript, git"></textarea></div>
+        <div class="field"><label for="jExp">Minimum experience (years)</label><input id="jExp" type="number" min="0" max="40" step="0.5" value="0"></div>
+        <div class="field"><label for="jDesc">Description</label><textarea id="jDesc"></textarea></div>
+        <div class="row" style="justify-content:flex-end;gap:10px">
+          <button class="btn ghost" type="button" id="dlgCancel" style="flex:0 0 auto;min-width:0">Cancel</button>
+          <button class="btn primary" type="submit" style="flex:0 0 auto;min-width:0">Save job</button>
+        </div>
+      </form>
+    </dialog>
+  </main>
+  <script src="js/app.js"></script>
+      <!-- Your login form and other HTML content -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ResumeLens AI - see how your resume matches the job</title>
+  <meta name="description" content="Upload a PDF resume, pick a role and see an explained match score, missing skills and a 30-60-90 day plan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <header id="nav"></header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="tag ai" style="margin-bottom:14px">Explainable Resume Intelligence</span>
+        <h1>See exactly why your resume does or doesn't match the job.</h1>
+        <p class="lead">Upload a PDF, choose a role, and get a score you can trace back to specific skills, experience and wording, plus a plan to close the gaps.</p>
+        <div class="cta" id="cta">
+          <a class="btn primary" href="signup.html">Create free account</a>
+          <a class="btn" href="login.html">Log in</a>
+        </div>
+      </div>
+      <div class="specimen" aria-label="Example result">
+        <svg class="ring" viewBox="0 0 120 120" role="img" aria-label="Score 82 out of 100">
+          <circle class="ring-bg" cx="60" cy="60" r="52"/>
+          <circle class="ring-fg good" cx="60" cy="60" r="52" stroke-dasharray="326.7" stroke-dashoffset="58.8"/>
+          <text x="60" y="64" font-size="30" font-weight="700">82</text>
+          <text x="60" y="82" font-size="11" style="fill:var(--muted)">of 100</text>
+        </svg>
+        <div class="doc">
+          <b>Frontend Developer</b>
+          <p style="margin:2px 0 10px">8 of 10 required skills found</p>
+          <div class="chips">
+            <span class="chip good">react</span><span class="chip good">typescript</span><span class="chip good">tailwind css</span>
+            <span class="chip bad">next.js</span><span class="chip bad">accessibility</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>What you get from every analysis</h2>
+      <div class="grid g3" style="margin-top:20px">
+        <div class="feature"><h3>A score with reasons</h3><p>Skills 40%, wording similarity 25%, experience 20%, education 15%. Each part says why it scored what it did.</p></div>
+        <div class="feature"><h3>Missing skills, ranked</h3><p>Every gap gets a High, Medium or Low priority and one thing to learn, so you know where to start.</p></div>
+        <div class="feature"><h3>Your five best-fit roles</h3><p>Compare one resume against all twelve roles and see which ones you are closest to today.</p></div>
+        <div class="feature"><h3>ATS and keyword check</h3><p>Find the missing keywords and formatting problems that make applicant tracking systems skip a resume.</p></div>
+        <div class="feature"><h3>30-60-90 day roadmap</h3><p>A short learning plan built from your own gaps, not a generic checklist.</p></div>
+        <div class="feature"><h3>History you can revisit</h3><p>Every analysis is saved, so you can see your score rise as you improve the resume.</p></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>How it works</h2>
+      <ol class="steps-list" style="margin-top:20px">
+        <li><b>Sign up</b>Create a profile once.</li>
+        <li><b>Upload a PDF</b>Education, experience and skills are read for you.</li>
+        <li><b>Pick a role</b>Choose one of 12 roles or add your own.</li>
+        <li><b>Read the report</b>Fix the gaps and analyse again.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer><div class="container">ResumeLens AI. Scores are guidance to help you improve a resume, not a hiring decision.</div></footer>
+  <script src="js/app.js"></script>
+      <!-- Your login form and other HTML content -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html
