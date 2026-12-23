@@ -1,0 +1,7 @@
+flask>=3.0
+flask-cors>=4.0
+pypdf>=4.0
+scikit-learn      # install the SAME version Colab printed in Step 1 (e.g. scikit-learn==1.6.1)
+joblib
+numpy
+scipy
